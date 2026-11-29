@@ -8,15 +8,15 @@
     <body>
         <div id="condition">
             <h2 style="text-align: center;">絞り込み条件</h2>
+            <input type="checkbox"><span class="condition-title">譜面定数</span>
             <article id="condition-difficulty" class="condition-elements">
-                <input type="checkbox"><span class="condition-title">譜面定数</span>
                 <div> 
                     <input type="number" min="0">以上
                     <input type="number">以下
                 </div>
             </article>
+            <input type="checkbox"><span class="condition-title">難易度</span>
             <article id="condition-difficultType" class="condition-elements">
-                <input type="checkbox"><span class="condition-title">難易度</span>
                 <div>
                     <input name="condition-difficultType-check" type="checkbox"> PST
                     <input name="condition-difficultType-check" type="checkbox"> PRS
@@ -26,9 +26,10 @@
                     <input name="condition-difficultType-check" type="checkbox"> INS
                 </div>
             </article>
+            <input type="checkbox"><span class="condition-title">パック</span> <!--buttonにして別タブにしてもいいかも-->
             <article id="condition-packs" class="condition-elements">
-                <input type="checkbox"><span class="condition-title">パック</span> <!--buttonにして別タブにしてもいいかも-->
             </article>
+            <input type="checkbox"><span class="condition-title">除外曲</span>
             <article id="condition-removed" class="condition-elements">
                 <button id="removed-link">除外曲を設定する</button>
             </article>
