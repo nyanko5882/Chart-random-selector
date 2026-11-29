@@ -12,6 +12,11 @@ const DIFF_IMG = {
 
 }; // ← ◆ロゴの実際のパスに後で直す
 
+const DIFF_COLOR = {
+    pst: "#5CBAD3", prs: "#B5C76F", ftr: "#814370",
+    etr: "#8A7AA5", byd: "#BF0D25", ins: "#4543C0",
+};
+
 const SCORES = { pm: 10_000_000, explus: 9_900_000, ex: 9_800_000 };
 
 const levelToNumber = (lv) => parseFloat(lv) + (lv.endsWith("+") ? 0.5 : 0);
@@ -67,6 +72,8 @@ function show(c) {
     $("#songname").textContent = c.song.title;
     $("#difficultType").src = DIFF_IMG[c.diff];
     $("#difficultType").alt = c.diff.toUpperCase();
+    const badge = $("#diff-badge");
+    badge.style.setProperty("--diff-color", DIFF_COLOR[c.diff]);
     $("#diff-label").textContent = c.diff.toUpperCase();
     $("#difficulty").textContent = c.level;
     $("#data-composer").textContent = c.song.composer;
