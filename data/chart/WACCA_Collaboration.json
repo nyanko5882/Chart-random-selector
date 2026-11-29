@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Quon",
+      "slug": "Quon【WACCA】",
       "composer": "DJ Noriken",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "with U",
+      "slug": "with U",
       "composer": "t+pazolite & Massive New Krewfeat. リリィ(CV:青木志貴)",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Let you DIVE! (nitro rmx)",
+      "slug": "Let you DIVE! (nitro rmx)",
       "composer": "nitro",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -35,6 +38,7 @@
     },
     {
       "title": "Mazy Metroplex",
+      "slug": "Mazy Metroplex",
       "composer": "aran",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -45,6 +49,7 @@
     },
     {
       "title": "GENOCIDER",
+      "slug": "GENOCIDER",
       "composer": "DJ Myosuke",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -55,6 +60,7 @@
     },
     {
       "title": "Stratoliner",
+      "slug": "Stratoliner",
       "composer": "C-Show",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -65,6 +71,7 @@
     },
     {
       "title": "Ouvertüre",
+      "slug": "Ouvertüre",
       "composer": "USAO & DJ Genkifeat. ルーン(CV:河瀬茉希)",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -75,6 +82,7 @@
     },
     {
       "title": "XTREME",
+      "slug": "XTREME",
       "composer": "USAO",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -85,6 +93,7 @@
     },
     {
       "title": "eden",
+      "slug": "eden",
       "composer": "\"漆黒\"の堕天使《Gram》†Versus†\"聖刻\"の熾天使《Gram》",
       "pack": "wacca_collaboration",
       "difficulty": {
@@ -95,6 +104,7 @@
     },
     {
       "title": "Meta-Mysteria",
+      "slug": "Meta-Mysteria",
       "composer": "DJ Noriken",
       "pack": "wacca_collaboration",
       "difficulty": {

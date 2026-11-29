@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Paper Witch",
+      "slug": "Paper Witch",
       "composer": "Yu-dachi",
       "pack": "esoteric_order",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Crystal Gravity",
+      "slug": "Crystal Gravity",
       "composer": "Tanchiky vs. siromaru",
       "pack": "esoteric_order",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Far Away Light",
+      "slug": "Far Away Light",
       "composer": "technoplanetfeat. はるの&黒沢ダイスケ",
       "pack": "esoteric_order",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "Löschen",
+      "slug": "Löschen",
       "composer": "BlackY feat. Risa Yuzuki",
       "pack": "esoteric_order",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "Aegleseeker",
+      "slug": "Aegleseeker",
       "composer": "Silentroom vs Frums",
       "pack": "esoteric_order",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "Seclusion",
+      "slug": "Seclusion",
       "composer": "Laur feat. Sennzai",
       "pack": "esoteric_order",
       "difficulty": {
@@ -64,6 +70,7 @@
     },
     {
       "title": "Coastal Highway",
+      "slug": "Coastal Highway",
       "composer": "Glitch Droids",
       "pack": "esoteric_order",
       "difficulty": {
@@ -74,6 +81,7 @@
     },
     {
       "title": "ΟΔΥΣΣΕΙΑ",
+      "slug": "ΟΔΥΣΣΕΙΑ",
       "composer": "Sober Bear",
       "pack": "esoteric_order",
       "difficulty": {
@@ -84,6 +92,7 @@
     },
     {
       "title": "Overwhelm",
+      "slug": "Overwhelm",
       "composer": "xi",
       "pack": "esoteric_order",
       "difficulty": {
@@ -94,6 +103,7 @@
     },
     {
       "title": "Small Cloud Sugar Candy",
+      "slug": "Small Cloud Sugar Candy",
       "composer": "テヅカ × Aoi feat.桃雛なの",
       "pack": "esoteric_order",
       "difficulty": {
@@ -105,6 +115,7 @@
     },
     {
       "title": "AlterAle",
+      "slug": "AlterAle",
       "composer": "Arik Kau Delay(アラ&かゆき&でり)",
       "pack": "esoteric_order",
       "difficulty": {
@@ -115,6 +126,7 @@
     },
     {
       "title": "光速神授説- Divine Light of Myriad -",
+      "slug": "光速神授説 - Divine Light of Myriad -",
       "composer": "yoho",
       "pack": "esoteric_order",
       "difficulty": {

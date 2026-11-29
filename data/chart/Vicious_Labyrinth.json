@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Iconoclast",
+      "slug": "Iconoclast",
       "composer": "Yamajet",
       "pack": "vicious_labyrinth",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "SOUNDWiTCH",
+      "slug": "SOUNDWiTCH",
       "composer": "HATE",
       "pack": "vicious_labyrinth",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "妖艶魔女 -trappola bewitching-",
+      "slug": "妖艶魔女 -trappola bewitching-",
       "composer": "gmtn.",
       "pack": "vicious_labyrinth",
       "difficulty": {
@@ -35,6 +38,7 @@
     },
     {
       "title": "conflict",
+      "slug": "conflict",
       "composer": "siromaru + cranky",
       "pack": "vicious_labyrinth",
       "difficulty": {
@@ -45,6 +49,7 @@
     },
     {
       "title": "Axium Crisis",
+      "slug": "Axium Crisis",
       "composer": "ak+q",
       "pack": "vicious_labyrinth",
       "difficulty": {
@@ -56,6 +61,7 @@
     },
     {
       "title": "Grievous Lady",
+      "slug": "Grievous Lady",
       "composer": "Team Grimoire vs Laur",
       "pack": "vicious_labyrinth",
       "difficulty": {

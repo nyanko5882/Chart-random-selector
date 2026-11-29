@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Defection",
+      "slug": "Defection",
       "composer": "TeddyLoid feat. DELTA",
       "pack": "final_verdict",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Infinite Strife,",
+      "slug": "Infinite Strife,",
       "composer": "BlackYooh vs. siromaru",
       "pack": "final_verdict",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "魔王",
+      "slug": "魔王",
       "composer": "sasakure.UK × TJ.hangneil",
       "pack": "final_verdict",
       "difficulty": {
@@ -36,6 +39,7 @@
     },
     {
       "title": "Pentiment",
+      "slug": "Pentiment",
       "composer": "Nothing But Requiem with Museo",
       "pack": "final_verdict",
       "difficulty": {
@@ -47,6 +51,7 @@
     },
     {
       "title": "Arcana Eden",
+      "slug": "Arcana Eden",
       "composer": "Team Grimoire vs Sakuzyo vs Laur",
       "pack": "final_verdict",
       "difficulty": {
@@ -58,6 +63,7 @@
     },
     {
       "title": "Testify",
+      "slug": "Testify",
       "composer": "void (Mournfinale) feat. 星熊南巫",
       "pack": "final_verdict",
       "difficulty": {
@@ -69,6 +75,7 @@
     },
     {
       "title": "Loveless Dress",
+      "slug": "Loveless Dress",
       "composer": "かねこちはる",
       "pack": "final_verdict",
       "difficulty": {
@@ -79,6 +86,7 @@
     },
     {
       "title": "Last",
+      "slug": "Last",
       "composer": "onoken",
       "pack": "final_verdict",
       "difficulty": {
@@ -90,6 +98,7 @@
     },
     {
       "title": "Callima Karma",
+      "slug": "Callima Karma",
       "composer": "t+pazolite vs Feryquitous",
       "pack": "final_verdict",
       "difficulty": {

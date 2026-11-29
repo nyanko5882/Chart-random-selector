@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Bullet Waiting for Me(James Landino remix)",
+      "slug": "Bullet Waiting for Me (James Landino remix)",
       "composer": "Nikki Simmons",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Devillic Sphere",
+      "slug": "Devillic Sphere",
       "composer": "3R2",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Lucid Traveler",
+      "slug": "Lucid Traveler",
       "composer": "Akira Complex vs 3R2",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "CHAOS",
+      "slug": "CHAOS",
       "composer": "Æsir",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "Used to be",
+      "slug": "Used to be",
       "composer": "KIVΛ",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "syūten",
+      "slug": "syūten",
       "composer": "Apo11o\"COLLAPSAR\"programft. 大瀬良あい",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -64,6 +70,7 @@
     },
     {
       "title": "DRG",
+      "slug": "DRG",
       "composer": "onoken",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -74,6 +81,7 @@
     },
     {
       "title": "99 Glooms",
+      "slug": "99 Glooms",
       "composer": "Sta",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -84,6 +92,7 @@
     },
     {
       "title": "͟͝͞Ⅱ́̕",
+      "slug": "Ⅱ",
       "composer": "Cytus",
       "pack": "cytus_ii_collaboration",
       "difficulty": {
@@ -94,6 +103,7 @@
     },
     {
       "title": "Magnolia",
+      "slug": "Magnolia",
       "composer": "M2U Vocal by Guriri",
       "pack": "cytus_ii_collaboration",
       "difficulty": {

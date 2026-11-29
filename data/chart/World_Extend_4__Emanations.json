@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "始マリノ詩",
+      "slug": "始マリノ詩",
       "composer": "有村京悟 feat. July",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "mod",
+      "slug": "mod",
       "composer": "kalsoer",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Particle",
+      "slug": "Particle",
       "composer": "Lime / Kankitsu",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -36,6 +39,7 @@
     },
     {
       "title": "Paradox Palette",
+      "slug": "Paradox Palette",
       "composer": "Aethoro",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -47,6 +51,7 @@
     },
     {
       "title": "Xxium and Purple haze",
+      "slug": "Xxium and Purple haze",
       "composer": "D.watt",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -58,6 +63,7 @@
     },
     {
       "title": "taboo tears you up 2017",
+      "slug": "taboo tears you up 2017",
       "composer": "REDALiCE",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -69,6 +75,7 @@
     },
     {
       "title": "undefined",
+      "slug": "undefined",
       "composer": "planless & 乃花こより",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -79,6 +86,7 @@
     },
     {
       "title": "~_+",
+      "slug": "~_+",
       "composer": "AQUASINE ~ MEMODEMO+ METAROOM",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -89,6 +97,7 @@
     },
     {
       "title": "おまじない",
+      "slug": "おまじない",
       "composer": "Tsubusare BOZZ × Madoka*",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -99,6 +108,7 @@
     },
     {
       "title": "森奥虚跡",
+      "slug": "森奥虚跡",
       "composer": "ShiBa",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -109,6 +119,7 @@
     },
     {
       "title": "3rd Avenue",
+      "slug": "3rd Avenue",
       "composer": "Sound Souler",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -119,6 +130,7 @@
     },
     {
       "title": "Vallista",
+      "slug": "Vallista",
       "composer": "Sakuzyo",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -129,6 +141,7 @@
     },
     {
       "title": "MIRROR - kamome sano remix",
+      "slug": "MIRROR - kamome sano remix",
       "composer": "kamome sano",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -139,6 +152,7 @@
     },
     {
       "title": "Riot in the System",
+      "slug": "Riot in the System",
       "composer": "Laur & Massive New Krewfeat. 社築",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -150,6 +164,7 @@
     },
     {
       "title": "flexidefine",
+      "slug": "flexidefine",
       "composer": "Lamanya",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -160,6 +175,7 @@
     },
     {
       "title": "Cosmogyral",
+      "slug": "Cosmogyral",
       "composer": "Darren + Altermis",
       "pack": "world_extend_4_emanations",
       "difficulty": {
@@ -171,6 +187,7 @@
     },
     {
       "title": "Voyage to the Future",
+      "slug": "Voyage to the Future",
       "composer": "Shunji Fujii feat. 千花",
       "pack": "world_extend_4_emanations",
       "difficulty": {

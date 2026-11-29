@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Ladymade Star",
+      "slug": "Ladymade Star",
       "composer": "ESTi",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "End of The Moonlight",
+      "slug": "End of The Moonlight",
       "composer": "Forte Escape",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "U.A.D",
+      "slug": "U.A.D",
       "composer": "HAYAKO",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -36,6 +39,7 @@
     },
     {
       "title": "OBLIVION",
+      "slug": "OBLIVION",
       "composer": "ESTi",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -47,6 +51,7 @@
     },
     {
       "title": "Nightmare",
+      "slug": "Nightmare",
       "composer": "M2U",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -58,6 +63,7 @@
     },
     {
       "title": "I want You",
+      "slug": "I want You",
       "composer": "Lin-G",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -69,6 +75,7 @@
     },
     {
       "title": "Syriana",
+      "slug": "Syriana",
       "composer": "BEXTER",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -79,6 +86,7 @@
     },
     {
       "title": "Liar",
+      "slug": "Liar",
       "composer": "zts",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -89,6 +97,7 @@
     },
     {
       "title": "BlythE",
+      "slug": "BlythE",
       "composer": "M2U",
       "pack": "djmax_collaboration",
       "difficulty": {
@@ -100,6 +109,7 @@
     },
     {
       "title": "We're All Gonna Die",
+      "slug": "We're All Gonna Die",
       "composer": "Paul Bazooka",
       "pack": "djmax_collaboration",
       "difficulty": {

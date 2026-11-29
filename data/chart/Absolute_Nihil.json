@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "In Vain",
+      "slug": "In Vain",
       "composer": "ryhki",
       "pack": "absolute_nihil",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Hypnotize",
+      "slug": "Hypnotize",
       "composer": "rejection",
       "pack": "absolute_nihil",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Ashen 6oundary",
+      "slug": "Ashen 6oundary",
       "composer": "YUKIYANAGI",
       "pack": "absolute_nihil",
       "difficulty": {
@@ -35,6 +38,7 @@
     },
     {
       "title": "Judgement",
+      "slug": "Judgement",
       "composer": "Tatsunoshin",
       "pack": "absolute_nihil",
       "difficulty": {
@@ -45,6 +49,7 @@
     },
     {
       "title": "ALTER EGO",
+      "slug": "ALTER EGO",
       "composer": "Yuta Imai vs Qlarabelle",
       "pack": "absolute_nihil",
       "difficulty": {

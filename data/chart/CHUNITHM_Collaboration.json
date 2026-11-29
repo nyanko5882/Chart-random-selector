@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Garakuta Doll Play",
+      "slug": "Garakuta Doll Play",
       "composer": "t+pazolite",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "怒槌",
+      "slug": "怒槌",
       "composer": "光吉猛修",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "World Vanquisher",
+      "slug": "World Vanquisher",
       "composer": "void (Mournfinale)",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "Climax",
+      "slug": "Climax",
       "composer": "USAO",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "Last Celebration",
+      "slug": "Last Celebration",
       "composer": "Laur vs CK",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "業 -善なる神とこの世の悪について-",
+      "slug": "業 -善なる神とこの世の悪について-",
       "composer": "光吉猛修 VS 穴山大輔",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -64,6 +70,7 @@
     },
     {
       "title": "コスモポップファンクラブ",
+      "slug": "コスモポップファンクラブ",
       "composer": "ナユタン星人",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -74,6 +81,7 @@
     },
     {
       "title": "IMPACT",
+      "slug": "IMPACT",
       "composer": "USAO feat. 光吉猛修",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -85,6 +93,7 @@
     },
     {
       "title": "Genesis",
+      "slug": "Genesis【CHUNITHM】",
       "composer": "Morrigan feat.Lily",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -95,6 +104,7 @@
     },
     {
       "title": "Trrricksters!!",
+      "slug": "Trrricksters!!",
       "composer": "s-don vs. 翡乃イスカ",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -105,6 +115,7 @@
     },
     {
       "title": "蜘蛛の糸",
+      "slug": "蜘蛛の糸",
       "composer": "きくお×cosMo＠暴走P feat.影縫英",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -115,6 +126,7 @@
     },
     {
       "title": "Ignition",
+      "slug": "Ignition",
       "composer": "パソコン音楽クラブ",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -125,6 +137,7 @@
     },
     {
       "title": "BlazinG AIR",
+      "slug": "BlazinG AIR",
       "composer": "kanone",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -136,6 +149,7 @@
     },
     {
       "title": "8-EM",
+      "slug": "8-EM",
       "composer": "Sampling Masters AYA",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -147,6 +161,7 @@
     },
     {
       "title": "DA'AT -The First Seeker of Souls-",
+      "slug": "DA'AT -The First Seeker of Souls-",
       "composer": "水野健治 VS 大国奏音",
       "pack": "chunithm_collaboration",
       "difficulty": {
@@ -157,6 +172,7 @@
     },
     {
       "title": "Aether Crest: Astral",
+      "slug": "Aether Crest： Astral",
       "composer": "void (Mournfinale) × 水野健治",
       "pack": "chunithm_collaboration",
       "difficulty": {

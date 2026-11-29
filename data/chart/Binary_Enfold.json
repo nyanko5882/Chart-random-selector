@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "next to you",
+      "slug": "next to you",
       "composer": "uma feat. 橘花音",
       "pack": "binary_enfold",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "Silent Rush",
+      "slug": "Silent Rush",
       "composer": "Soleily",
       "pack": "binary_enfold",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Strongholds",
+      "slug": "Strongholds",
       "composer": "Yooh",
       "pack": "binary_enfold",
       "difficulty": {
@@ -35,6 +38,7 @@
     },
     {
       "title": "Memory Forest",
+      "slug": "Memory Forest",
       "composer": "ETIA.",
       "pack": "binary_enfold",
       "difficulty": {
@@ -45,6 +49,7 @@
     },
     {
       "title": "Singularity",
+      "slug": "Singularity",
       "composer": "ETIA.",
       "pack": "binary_enfold",
       "difficulty": {
@@ -56,6 +61,7 @@
     },
     {
       "title": "Cosmica",
+      "slug": "Cosmica",
       "composer": "Nhato",
       "pack": "binary_enfold",
       "difficulty": {
@@ -66,6 +72,7 @@
     },
     {
       "title": "Ascent",
+      "slug": "Ascent",
       "composer": "TANUKI",
       "pack": "binary_enfold",
       "difficulty": {
@@ -76,6 +83,7 @@
     },
     {
       "title": "Live Fast Die Young",
+      "slug": "Live Fast Die Young",
       "composer": "anubasu-anubasu",
       "pack": "binary_enfold",
       "difficulty": {

@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Moonlight of Sand Castle",
+      "slug": "Moonlight of Sand Castle",
       "composer": "旅人E",
       "pack": "dynamix_collaboration",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "REconstruction",
+      "slug": "REconstruction",
       "composer": "Ryazan",
       "pack": "dynamix_collaboration",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Evoltex (poppi'n mix)",
+      "slug": "Evoltex (poppi'n mix)",
       "composer": "Arch vs n3pu",
       "pack": "dynamix_collaboration",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "Oracle",
+      "slug": "Oracle",
       "composer": "TQ☆",
       "pack": "dynamix_collaboration",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "αterlβus",
+      "slug": "αterlβus",
       "composer": "Aoi",
       "pack": "dynamix_collaboration",
       "difficulty": {

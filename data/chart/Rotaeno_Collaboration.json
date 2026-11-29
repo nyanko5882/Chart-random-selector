@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Waltz for Lorelei",
+      "slug": "Waltz for Lorelei",
       "composer": "Sobrem & 庭師",
       "pack": "rotaeno_collaboration",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "Dual Doom Deathmatch",
+      "slug": "Dual Doom Deathmatch",
       "composer": "Kobaryo vs HyuN",
       "pack": "rotaeno_collaboration",
       "difficulty": {
@@ -26,6 +28,7 @@
     },
     {
       "title": "Inverted World",
+      "slug": "Inverted World",
       "composer": "ARForest",
       "pack": "rotaeno_collaboration",
       "difficulty": {
@@ -37,6 +40,7 @@
     },
     {
       "title": "MVURBD",
+      "slug": "MVURBD",
       "composer": "ETIA.",
       "pack": "rotaeno_collaboration",
       "difficulty": {
@@ -47,6 +51,7 @@
     },
     {
       "title": "Vulcānus",
+      "slug": "Vulcānus",
       "composer": "Team Grimoire vs Aoi",
       "pack": "rotaeno_collaboration",
       "difficulty": {

@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Viola Illyria",
+      "slug": "Viola Illyria",
       "composer": "Kolaa",
       "pack": "liminal_eclipse",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Vainspire",
+      "slug": "Vainspire",
       "composer": "satella",
       "pack": "liminal_eclipse",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "No Way Back",
+      "slug": "No Way Back",
       "composer": "Nhato",
       "pack": "liminal_eclipse",
       "difficulty": {
@@ -36,6 +39,7 @@
     },
     {
       "title": "ANDORXOR",
+      "slug": "ANDORXOR",
       "composer": "Sobrem",
       "pack": "liminal_eclipse",
       "difficulty": {
@@ -47,6 +51,7 @@
     },
     {
       "title": "Undying Macula",
+      "slug": "Undying Macula",
       "composer": "Ashrount",
       "pack": "liminal_eclipse",
       "difficulty": {

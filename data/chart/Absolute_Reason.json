@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Antithese",
+      "slug": "Antithese",
       "composer": "Blacklolita",
       "pack": "absolute_reason",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "Black Territory",
+      "slug": "Black Territory",
       "composer": "DJ Myosuke",
       "pack": "absolute_reason",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Corruption",
+      "slug": "Corruption",
       "composer": "3R2",
       "pack": "absolute_reason",
       "difficulty": {
@@ -35,6 +38,7 @@
     },
     {
       "title": "Vicious Heroism",
+      "slug": "Vicious Heroism",
       "composer": "Kobaryo",
       "pack": "absolute_reason",
       "difficulty": {
@@ -46,6 +50,7 @@
     },
     {
       "title": "Cyaegha",
+      "slug": "Cyaegha",
       "composer": "USAO",
       "pack": "absolute_reason",
       "difficulty": {
