@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Lazy Addiction",
+      "slug": "Lazy Addiction",
       "composer": "sky_delta",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Dazzle hop",
+      "slug": "Dazzle hop",
       "composer": "Sampling Masters MEGA",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Viyella's Tears",
+      "slug": "Viyella's Tears",
       "composer": "Laur",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "ω4",
+      "slug": "ω4",
       "composer": "穴山大輔 VS 光吉猛修 VS Kai",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "心",
+      "slug": "心",
       "composer": "削除 (Violin : Katali)",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "Ai Drew",
+      "slug": "Ai Drew",
       "composer": "Feryquitous",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -64,6 +70,7 @@
     },
     {
       "title": "FLUFFY FLASH",
+      "slug": "FLUFFY FLASH",
       "composer": "Kobaryo",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -74,6 +81,7 @@
     },
     {
       "title": "Good bye, Merry-Go-Round.",
+      "slug": "Good bye, Merry-Go-Round.",
       "composer": "Yooh",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -84,6 +92,7 @@
     },
     {
       "title": "LAMIA",
+      "slug": "LAMIA",
       "composer": "BlackY",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -94,6 +103,7 @@
     },
     {
       "title": "LiftOff",
+      "slug": "LiftOff",
       "composer": "MAYA AKAI",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -105,6 +115,7 @@
     },
     {
       "title": "SUPER AMBULANCE",
+      "slug": "SUPER AMBULANCE",
       "composer": "AJURIKA",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -115,6 +126,7 @@
     },
     {
       "title": "Don't Fight The Music",
+      "slug": "Don't Fight The Music",
       "composer": "黒魔",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {
@@ -126,6 +138,7 @@
     },
     {
       "title": "And Revive The Melody",
+      "slug": "And Revive The Melody",
       "composer": "黒魔",
       "pack": "o_n_g_e_k_i_collaboration",
       "difficulty": {

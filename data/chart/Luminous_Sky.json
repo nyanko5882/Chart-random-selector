@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "九番目の迷路",
+      "slug": "九番目の迷路",
       "composer": "アリスシャッハと魔法の楽団",
       "pack": "luminous_sky",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "The Message",
+      "slug": "The Message",
       "composer": "Jun Kuroda",
       "pack": "luminous_sky",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Sulfur",
+      "slug": "Sulfur",
       "composer": "ぺのれり",
       "pack": "luminous_sky",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "Halcyon",
+      "slug": "Halcyon",
       "composer": "xi",
       "pack": "luminous_sky",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "Ether Strike",
+      "slug": "Ether Strike",
       "composer": "Akira Complex",
       "pack": "luminous_sky",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "Fracture Ray",
+      "slug": "Fracture Ray",
       "composer": "Sakuzyo",
       "pack": "luminous_sky",
       "difficulty": {

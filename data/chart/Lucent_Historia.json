@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Swan Song",
+      "slug": "Swan Song",
       "composer": "void (Mournfinale)",
       "pack": "lucent_historia",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Renegade",
+      "slug": "Renegade",
       "composer": "sky_delta",
       "pack": "lucent_historia",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Rays of Remnant",
+      "slug": "Rays of Remnant",
       "composer": "May × Felysrator",
       "pack": "lucent_historia",
       "difficulty": {
@@ -36,6 +39,7 @@
     },
     {
       "title": "Breach of Faith",
+      "slug": "Breach of Faith",
       "composer": "Supire feat.eili",
       "pack": "lucent_historia",
       "difficulty": {
@@ -47,6 +51,7 @@
     },
     {
       "title": "Lament Rain",
+      "slug": "Lament Rain",
       "composer": "Ashrount vs. 打打だいず",
       "pack": "lucent_historia",
       "difficulty": {
@@ -58,6 +63,7 @@
     },
     {
       "title": "Designant.",
+      "slug": "Designant.",
       "composer": "Designant",
       "pack": "lucent_historia",
       "difficulty": {
@@ -69,6 +75,7 @@
     },
     {
       "title": "Astral Quantization",
+      "slug": "Astral Quantization",
       "composer": "Dj Grimoire",
       "pack": "lucent_historia",
       "difficulty": {

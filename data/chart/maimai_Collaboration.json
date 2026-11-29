@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "四月の雨",
+      "slug": "四月の雨",
       "composer": "cubesato",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "7thSense",
+      "slug": "7thSense",
       "composer": "削除",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Oshama Scramble!",
+      "slug": "Oshama Scramble!",
       "composer": "t+pazolite",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "AMAZING MIGHTYYYY!!!!",
+      "slug": "AMAZING MIGHTYYYY!!!!",
       "composer": "WAiKURO",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "CYCLES",
+      "slug": "CYCLES",
       "composer": "Masayoshi Minoshima feat. 綾倉盟",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "MAXRAGE",
+      "slug": "MAXRAGE",
       "composer": "EBIMAYO",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -64,6 +70,7 @@
     },
     {
       "title": "[X]",
+      "slug": "［X］",
       "composer": "Blacklolita",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -74,6 +81,7 @@
     },
     {
       "title": "TEmPTaTiON",
+      "slug": "TEmPTaTiON",
       "composer": "かねこちはる",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -84,6 +92,7 @@
     },
     {
       "title": "BREaK! BREaK! BREaK!",
+      "slug": "BREaK! BREaK! BREaK!",
       "composer": "HiTECH NINJA vs Cranky",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -95,6 +104,7 @@
     },
     {
       "title": "Straight into the lights",
+      "slug": "Straight into the lights",
       "composer": "Cosmograph",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -106,6 +116,7 @@
     },
     {
       "title": "ViRTUS",
+      "slug": "ViRTUS",
       "composer": "Hiro",
       "pack": "maimai_collaboration",
       "difficulty": {
@@ -117,6 +128,7 @@
     },
     {
       "title": "ヨミビトシラズ",
+      "slug": "ヨミビトシラズ",
       "composer": "Limonène (サノカモメ+月島春果)",
       "pack": "maimai_collaboration",
       "difficulty": {

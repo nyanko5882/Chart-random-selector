@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Saint or Sinner",
+      "slug": "Saint or Sinner",
       "composer": "crayvxn",
       "pack": "adverse_prelude",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "Vindication",
+      "slug": "Vindication",
       "composer": "Laur",
       "pack": "adverse_prelude",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Heavensdoor",
+      "slug": "Heavensdoor",
       "composer": "LeaF",
       "pack": "adverse_prelude",
       "difficulty": {
@@ -36,6 +39,7 @@
     },
     {
       "title": "Ringed Genesis",
+      "slug": "Ringed Genesis",
       "composer": "Edelritter",
       "pack": "adverse_prelude",
       "difficulty": {
@@ -46,6 +50,7 @@
     },
     {
       "title": "BLRINK",
+      "slug": "BLRINK",
       "composer": "Sta",
       "pack": "adverse_prelude",
       "difficulty": {
@@ -56,6 +61,7 @@
     },
     {
       "title": "Particle Arts",
+      "slug": "Particle Arts",
       "composer": "Virtual Self",
       "pack": "adverse_prelude",
       "difficulty": {

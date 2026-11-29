@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Vivid Theory",
+      "slug": "Vivid Theory",
       "composer": "ak+q",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "1F√",
+      "slug": "1F√",
       "composer": "WHITEFISTS",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Gekka (Short Version)",
+      "slug": "Gekka (Short Version)",
       "composer": "Nhato",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "Give Me a Nightmare",
+      "slug": "Give Me a Nightmare",
       "composer": "アリスシャッハと魔法の楽団",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "Black Lotus",
+      "slug": "Black Lotus",
       "composer": "wa.",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "Faint Light (Arcaea Edit)",
+      "slug": "Faint Light (Arcaea Edit)",
       "composer": "Taishi",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -64,6 +70,7 @@
     },
     {
       "title": "CROSS†OVER",
+      "slug": "CROSS†OVER",
       "composer": "HyuN feat. LyuU",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -74,6 +81,7 @@
     },
     {
       "title": "Lapis",
+      "slug": "Lapis",
       "composer": "SHIKI",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -84,6 +92,7 @@
     },
     {
       "title": "Purple Verse",
+      "slug": "Purple Verse",
       "composer": "Hommarju",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -95,6 +104,7 @@
     },
     {
       "title": "Glow",
+      "slug": "Glow",
       "composer": "SPACELECTRO",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -105,6 +115,7 @@
     },
     {
       "title": "enchanted love",
+      "slug": "enchanted love",
       "composer": "linear ring",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -115,6 +126,7 @@
     },
     {
       "title": "竹",
+      "slug": "竹",
       "composer": "立秋 feat. ちょこ",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -125,6 +137,7 @@
     },
     {
       "title": "Life is PIANO",
+      "slug": "Life is PIANO",
       "composer": "Junk",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -135,6 +148,7 @@
     },
     {
       "title": "Vandalism",
+      "slug": "Vandalism",
       "composer": "Ashrount",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -145,6 +159,7 @@
     },
     {
       "title": "Turbocharger",
+      "slug": "Turbocharger",
       "composer": "A/I",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -155,6 +170,7 @@
     },
     {
       "title": "狂言綺語",
+      "slug": "狂言綺語",
       "composer": "影虎。& ikaruga_nex",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -166,6 +182,7 @@
     },
     {
       "title": "HIVEMIND",
+      "slug": "HIVEMIND",
       "composer": "かたぎり",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -176,6 +193,7 @@
     },
     {
       "title": "blue comet",
+      "slug": "blue comet",
       "composer": "ああああ",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -186,6 +204,7 @@
     },
     {
       "title": "ENERGY SYNERGY MATRIX",
+      "slug": "ENERGY SYNERGY MATRIX",
       "composer": "Tanchiky",
       "pack": "extend_archive_1_visions",
       "difficulty": {
@@ -197,6 +216,7 @@
     },
     {
       "title": "G e n g a o z o",
+      "slug": "G e n g a o z o",
       "composer": "-45",
       "pack": "extend_archive_1_visions",
       "difficulty": {

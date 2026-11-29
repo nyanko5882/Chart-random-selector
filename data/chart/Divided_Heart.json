@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "First Snow",
+      "slug": "First Snow",
       "composer": "黒魔",
       "pack": "divided_heart",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Blue Rose",
+      "slug": "Blue Rose",
       "composer": "Cosmograph",
       "pack": "divided_heart",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Blocked Library",
+      "slug": "Blocked Library",
       "composer": "影虎。",
       "pack": "divided_heart",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "nέο κόsmo",
+      "slug": "nέο κόsmo",
       "composer": "ak+q × Street",
       "pack": "divided_heart",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "Lightning Screw",
+      "slug": "Lightning Screw",
       "composer": "HiTECH NINJA",
       "pack": "divided_heart",
       "difficulty": {

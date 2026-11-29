@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "ラヴィ",
+      "slug": "ラヴィ",
       "composer": "すりぃ",
       "pack": "virtual_singers",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "神っぽいな",
+      "slug": "神っぽいな",
       "composer": "ピノキオピー",
       "pack": "virtual_singers",
       "difficulty": {
@@ -26,6 +28,7 @@
     },
     {
       "title": "オーバーライド",
+      "slug": "オーバーライド",
       "composer": "吉田夜世",
       "pack": "virtual_singers",
       "difficulty": {
@@ -37,6 +40,7 @@
     },
     {
       "title": "テレパシ",
+      "slug": "テレパシ",
       "composer": "DECO*27",
       "pack": "virtual_singers",
       "difficulty": {
@@ -48,6 +52,7 @@
     },
     {
       "title": "愛して愛して愛して",
+      "slug": "愛して愛して愛して",
       "composer": "きくお",
       "pack": "virtual_singers",
       "difficulty": {

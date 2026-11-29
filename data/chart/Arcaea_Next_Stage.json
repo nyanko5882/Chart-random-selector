@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "INFINITE DIMENSION",
+      "slug": "INFINITE DIMENSION",
       "composer": "DJ Noriken × P*Light",
       "pack": "arcaea_next_stage",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "INCARNATOR₀₀",
+      "slug": "INCARNATOR₀₀",
       "composer": "Silentroom × N²",
       "pack": "arcaea_next_stage",
       "difficulty": {
@@ -26,6 +28,7 @@
     },
     {
       "title": "zephyrlasting",
+      "slug": "zephyrlasting",
       "composer": "s-don × nitro (lowiro)",
       "pack": "arcaea_next_stage",
       "difficulty": {
@@ -37,6 +40,7 @@
     },
     {
       "title": "MARENYX",
+      "slug": "MARENYX",
       "composer": "BlackY × Aoi",
       "pack": "arcaea_next_stage",
       "difficulty": {
@@ -48,6 +52,7 @@
     },
     {
       "title": "Code: Oblivion",
+      "slug": "Code： Oblivion",
       "composer": "Kobaryo × Gram",
       "pack": "arcaea_next_stage",
       "difficulty": {
@@ -59,6 +64,7 @@
     },
     {
       "title": "ΛZΛLEΛ",
+      "slug": "ΛZΛLEΛ",
       "composer": "ak+q × onoken",
       "pack": "arcaea_next_stage",
       "difficulty": {

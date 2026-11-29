@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Sayonara Hatsukoi",
+      "slug": "Sayonara Hatsukoi",
       "composer": "REDSHiFT",
       "pack": "arcaea",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "Fairytale",
+      "slug": "Fairytale",
       "composer": "chitose",
       "pack": "arcaea",
       "difficulty": {
@@ -26,6 +28,7 @@
     },
     {
       "title": "Vexaria",
+      "slug": "Vexaria",
       "composer": "ak+q",
       "pack": "arcaea",
       "difficulty": {
@@ -37,6 +40,7 @@
     },
     {
       "title": "Rise",
+      "slug": "Rise",
       "composer": "Combatplayer",
       "pack": "arcaea",
       "difficulty": {
@@ -47,6 +51,7 @@
     },
     {
       "title": "Lucifer",
+      "slug": "Lucifer",
       "composer": "chitose",
       "pack": "arcaea",
       "difficulty": {
@@ -57,6 +62,7 @@
     },
     {
       "title": "Snow White",
+      "slug": "Snow White",
       "composer": "Puru",
       "pack": "arcaea",
       "difficulty": {
@@ -68,6 +74,7 @@
     },
     {
       "title": "Shades of Light in aTranscendent Realm",
+      "slug": "Shades of Light in a Transcendent Realm",
       "composer": "ak+q",
       "pack": "arcaea",
       "difficulty": {
@@ -79,6 +86,7 @@
     },
     {
       "title": "Babaroque",
+      "slug": "Babaroque",
       "composer": "cYsmix",
       "pack": "arcaea",
       "difficulty": {
@@ -89,6 +97,7 @@
     },
     {
       "title": "Lost Civilization",
+      "slug": "Lost Civilization",
       "composer": "Laur vs CK",
       "pack": "arcaea",
       "difficulty": {
@@ -100,6 +109,7 @@
     },
     {
       "title": "GOODTEK (Arcaea Edit)",
+      "slug": "GOODTEK (Arcaea Edit)",
       "composer": "EBIMAYO",
       "pack": "arcaea",
       "difficulty": {
@@ -111,6 +121,7 @@
     },
     {
       "title": "qualia -ideaesthesia-",
+      "slug": "qualia -ideaesthesia-",
       "composer": "nitro",
       "pack": "arcaea",
       "difficulty": {
@@ -122,6 +133,7 @@
     },
     {
       "title": "Dement ~after legend~",
+      "slug": "Dement ~after legend~",
       "composer": "Cosmograph",
       "pack": "arcaea",
       "difficulty": {
@@ -133,6 +145,7 @@
     },
     {
       "title": "Dandelion",
+      "slug": "Dandelion",
       "composer": "Farhan",
       "pack": "arcaea",
       "difficulty": {
@@ -143,6 +156,7 @@
     },
     {
       "title": "Infinity Heaven",
+      "slug": "Infinity Heaven",
       "composer": "HyuN",
       "pack": "arcaea",
       "difficulty": {
@@ -154,6 +168,7 @@
     },
     {
       "title": "Anökumene",
+      "slug": "Anokumene",
       "composer": "Jun Kuroda",
       "pack": "arcaea",
       "difficulty": {
@@ -165,6 +180,7 @@
     },
     {
       "title": "Brand new world",
+      "slug": "Brand new world",
       "composer": "U-ske",
       "pack": "arcaea",
       "difficulty": {
@@ -175,6 +191,7 @@
     },
     {
       "title": "Chronostasis",
+      "slug": "Chronostasis",
       "composer": "黒皇帝",
       "pack": "arcaea",
       "difficulty": {
@@ -185,6 +202,7 @@
     },
     {
       "title": "神奈川電脳暗渠",
+      "slug": "神奈川電脳暗渠",
       "composer": "南ゆに",
       "pack": "arcaea",
       "difficulty": {
@@ -196,6 +214,7 @@
     },
     {
       "title": "クロートーと星の観測者",
+      "slug": "クロートーと星の観測者",
       "composer": "しーけー",
       "pack": "arcaea",
       "difficulty": {
@@ -207,6 +226,7 @@
     },
     {
       "title": "Ignotus",
+      "slug": "Ignotus",
       "composer": "ak+q",
       "pack": "arcaea",
       "difficulty": {
@@ -218,6 +238,7 @@
     },
     {
       "title": "ハルトピア ~Utopia of Spring~",
+      "slug": "ハルトピア ~Utopia of Spring~",
       "composer": "A-zu-ra",
       "pack": "arcaea",
       "difficulty": {
@@ -228,6 +249,7 @@
     },
     {
       "title": "Rabbit In The Black Room",
+      "slug": "Rabbit In The Black Room",
       "composer": "Rabbit House",
       "pack": "arcaea",
       "difficulty": {
@@ -238,6 +260,7 @@
     },
     {
       "title": "One Last Drive",
+      "slug": "One Last Drive",
       "composer": "REDSHiFT",
       "pack": "arcaea",
       "difficulty": {
@@ -248,6 +271,7 @@
     },
     {
       "title": "Dreamin' Attraction!!",
+      "slug": "Dreamin' Attraction!!",
       "composer": "翡乃イスカ",
       "pack": "arcaea",
       "difficulty": {
@@ -258,6 +282,7 @@
     },
     {
       "title": "Red and Blue",
+      "slug": "Red and Blue",
       "composer": "Silentroom",
       "pack": "arcaea",
       "difficulty": {
@@ -269,6 +294,7 @@
     },
     {
       "title": "Reinvent",
+      "slug": "Reinvent",
       "composer": "Sound Souler",
       "pack": "arcaea",
       "difficulty": {
@@ -279,6 +305,7 @@
     },
     {
       "title": "Syro",
+      "slug": "Syro",
       "composer": "Mitomoro",
       "pack": "arcaea",
       "difficulty": {
@@ -289,6 +316,7 @@
     },
     {
       "title": "Blaster",
+      "slug": "Blaster",
       "composer": "Massive New Krew",
       "pack": "arcaea",
       "difficulty": {
@@ -299,6 +327,7 @@
     },
     {
       "title": "Cybernecia Catharsis",
+      "slug": "Cybernecia Catharsis",
       "composer": "Tanchiky",
       "pack": "arcaea",
       "difficulty": {
@@ -310,6 +339,7 @@
     },
     {
       "title": "inkar-usi",
+      "slug": "inkar-usi",
       "composer": "DIA",
       "pack": "arcaea",
       "difficulty": {
@@ -321,6 +351,7 @@
     },
     {
       "title": "Suomi",
+      "slug": "Suomi",
       "composer": "Aire",
       "pack": "arcaea",
       "difficulty": {
@@ -332,6 +363,7 @@
     },
     {
       "title": "Bookmaker (2D Version)",
+      "slug": "Bookmaker (2D Version)",
       "composer": "Kobaryo",
       "pack": "arcaea",
       "difficulty": {
@@ -343,6 +375,7 @@
     },
     {
       "title": "堕楽の園",
+      "slug": "堕楽の園",
       "composer": "gmtn. (witch's slave)",
       "pack": "arcaea",
       "difficulty": {
@@ -353,6 +386,7 @@
     },
     {
       "title": "Nhelv",
+      "slug": "Nhelv",
       "composer": "Silentroom",
       "pack": "arcaea",
       "difficulty": {
@@ -364,6 +398,7 @@
     },
     {
       "title": "白道、多希望羊と信じありく。",
+      "slug": "白道、多希望羊と信じありく。",
       "composer": "Apo11o program ft. 大瀬良あい",
       "pack": "arcaea",
       "difficulty": {
@@ -374,6 +409,7 @@
     },
     {
       "title": "Purgatorium",
+      "slug": "Purgatorium",
       "composer": "お月さま交響曲",
       "pack": "arcaea",
       "difficulty": {
@@ -385,6 +421,7 @@
     },
     {
       "title": "Rugie",
+      "slug": "Rugie",
       "composer": "Feryquitous feat. Sennzai",
       "pack": "arcaea",
       "difficulty": {
@@ -395,6 +432,7 @@
     },
     {
       "title": "Grimheart",
+      "slug": "Grimheart",
       "composer": "Puru",
       "pack": "arcaea",
       "difficulty": {
@@ -405,6 +443,7 @@
     },
     {
       "title": "ReviXy",
+      "slug": "ReviXy",
       "composer": "ikaruga_nex",
       "pack": "arcaea",
       "difficulty": {
@@ -415,6 +454,7 @@
     },
     {
       "title": "VECTOЯ",
+      "slug": "VECTOЯ",
       "composer": "WHITEFISTS",
       "pack": "arcaea",
       "difficulty": {
@@ -425,6 +465,7 @@
     },
     {
       "title": "SUPERNOVA",
+      "slug": "SUPERNOVA",
       "composer": "BACO",
       "pack": "arcaea",
       "difficulty": {
@@ -435,6 +476,7 @@
     },
     {
       "title": "Diode",
+      "slug": "Diode",
       "composer": "Kolaa",
       "pack": "arcaea",
       "difficulty": {
@@ -445,6 +487,7 @@
     },
     {
       "title": "FREEF4LL",
+      "slug": "FREEF4LL",
       "composer": "YUKIYANAGI",
       "pack": "arcaea",
       "difficulty": {
@@ -456,6 +499,7 @@
     },
     {
       "title": "Monochrome Princess",
+      "slug": "Monochrome Princess",
       "composer": "polysha",
       "pack": "arcaea",
       "difficulty": {
@@ -466,6 +510,7 @@
     },
     {
       "title": "Senkyou",
+      "slug": "Senkyou",
       "composer": "MYTK",
       "pack": "arcaea",
       "difficulty": {
@@ -476,6 +521,7 @@
     },
     {
       "title": "world.execute(me);",
+      "slug": "world.execute(me);",
       "composer": "Mili",
       "pack": "arcaea",
       "difficulty": {
@@ -486,6 +532,7 @@
     },
     {
       "title": "Oblivia",
+      "slug": "Oblivia",
       "composer": "Saiph",
       "pack": "arcaea",
       "difficulty": {
@@ -497,6 +544,7 @@
     },
     {
       "title": "Ävril -Flicka i krans-",
+      "slug": "Ävril -Flicka i krans-",
       "composer": "Rigël Theatre",
       "pack": "arcaea",
       "difficulty": {
@@ -507,6 +555,7 @@
     },
     {
       "title": "Sakura Fubuki",
+      "slug": "Sakura Fubuki",
       "composer": "Street",
       "pack": "arcaea",
       "difficulty": {
@@ -517,6 +566,7 @@
     },
     {
       "title": "NULCTRL",
+      "slug": "NULCTRL",
       "composer": "Silentroom",
       "pack": "arcaea",
       "difficulty": {
@@ -527,6 +577,7 @@
     },
     {
       "title": "DDD",
+      "slug": "DDD",
       "composer": "はがね",
       "pack": "arcaea",
       "difficulty": {
@@ -537,6 +588,7 @@
     },
     {
       "title": "ネコノテ・カリタガール",
+      "slug": "ネコノテ・カリタガール",
       "composer": "Ino(chronoize)",
       "pack": "arcaea",
       "difficulty": {
@@ -547,6 +599,7 @@
     },
     {
       "title": "san skia",
+      "slug": "san skia",
       "composer": "ユアミトス",
       "pack": "arcaea",
       "difficulty": {
@@ -557,6 +610,7 @@
     },
     {
       "title": "Altair (feat. *spiLa*)",
+      "slug": "Altair (feat. *spiLa*)",
       "composer": "kamome sano & you",
       "pack": "arcaea",
       "difficulty": {
@@ -567,6 +621,7 @@
     },
     {
       "title": "無機質世界に彩を",
+      "slug": "無機質世界に彩を",
       "composer": "MisomyL",
       "pack": "arcaea",
       "difficulty": {
@@ -577,6 +632,7 @@
     },
     {
       "title": "Trap Crow",
+      "slug": "Trap Crow",
       "composer": "Puru",
       "pack": "arcaea",
       "difficulty": {
@@ -587,6 +643,7 @@
     },
     {
       "title": "だいあるのーと",
+      "slug": "だいあるのーと",
       "composer": "七草くりむ",
       "pack": "arcaea",
       "difficulty": {
@@ -597,6 +654,7 @@
     },
     {
       "title": "Remind the Souls (Short Version)",
+      "slug": "Remind the Souls (Short Version)",
       "composer": "Nhato",
       "pack": "arcaea",
       "difficulty": {
@@ -607,6 +665,7 @@
     },
     {
       "title": "The Formula",
+      "slug": "The Formula",
       "composer": "Junk",
       "pack": "arcaea",
       "difficulty": {
@@ -617,6 +676,7 @@
     },
     {
       "title": "Jingle",
+      "slug": "Jingle",
       "composer": "DJ Noriken",
       "pack": "arcaea",
       "difficulty": {
@@ -628,6 +688,7 @@
     },
     {
       "title": "エピクロスの虹はもう見えない",
+      "slug": "エピクロスの虹はもう見えない",
       "composer": "SYNC.ART'S feat.Misato",
       "pack": "arcaea",
       "difficulty": {
@@ -639,6 +700,7 @@
     },
     {
       "title": "SATISFACTION",
+      "slug": "SATISFACTION",
       "composer": "P*Light & DJ Noriken feat. KMNZ",
       "pack": "arcaea",
       "difficulty": {
@@ -650,6 +712,7 @@
     },
     {
       "title": "Dematerialized",
+      "slug": "Dematerialized",
       "composer": "In Love With A Ghost",
       "pack": "arcaea",
       "difficulty": {
@@ -661,6 +724,7 @@
     },
     {
       "title": "キャラメルポップコーンたべたいよ～",
+      "slug": "キャラメルポップコーンたべたいよ～",
       "composer": "ヤミナベレコーズ feat. 繭糸",
       "pack": "arcaea",
       "difficulty": {
@@ -672,6 +736,7 @@
     },
     {
       "title": "Renegade",
+      "slug": "Renegade【Arknights】",
       "composer": "Substantial, X.ARI, Jason Walsh",
       "pack": "arcaea",
       "difficulty": {

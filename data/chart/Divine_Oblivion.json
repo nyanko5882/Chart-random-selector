@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Balor",
+      "slug": "Balor",
       "composer": "Redsign",
       "pack": "divine_oblivion",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "DREAD AREA",
+      "slug": "DREAD AREA",
       "composer": "Ashrount vs. 打打だいず",
       "pack": "divine_oblivion",
       "difficulty": {
@@ -26,6 +28,7 @@
     },
     {
       "title": "un",
+      "slug": "un",
       "composer": "黒魔",
       "pack": "divine_oblivion",
       "difficulty": {
@@ -37,6 +40,7 @@
     },
     {
       "title": "Riven Pilgrimage",
+      "slug": "Riven Pilgrimage",
       "composer": "rejection & Supire feat. eili",
       "pack": "divine_oblivion",
       "difficulty": {
@@ -48,6 +52,7 @@
     },
     {
       "title": "Cataclysm Cry",
+      "slug": "Cataclysm Cry",
       "composer": "Aid",
       "pack": "divine_oblivion",
       "difficulty": {
@@ -59,6 +64,7 @@
     },
     {
       "title": "DEINOS PHAINEIN",
+      "slug": "DEINOS PHAINEIN",
       "composer": "Blacklolita vs Juggernaut.",
       "pack": "divine_oblivion",
       "difficulty": {
@@ -70,6 +76,7 @@
     },
     {
       "title": "Ember",
+      "slug": "Ember",
       "composer": "Powerless & siqlo feat. Tia",
       "pack": "divine_oblivion",
       "difficulty": {
@@ -80,6 +87,7 @@
     },
     {
       "title": "⊥⊬",
+      "slug": "⊥⊬",
       "composer": "Silentroom DismantledXOR かたぎり",
       "pack": "divine_oblivion",
       "difficulty": {

@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Dream goes on",
+      "slug": "Dream goes on",
       "composer": "Tiny Minim",
       "pack": "lanota_collaboration",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Journey",
+      "slug": "Journey",
       "composer": "ARForest",
       "pack": "lanota_collaboration",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Specta",
+      "slug": "Specta",
       "composer": "Junk",
       "pack": "lanota_collaboration",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "Quon",
+      "slug": "Quon",
       "composer": "Feryquitous",
       "pack": "lanota_collaboration",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "cyanine",
+      "slug": "cyanine",
       "composer": "jioyi",
       "pack": "lanota_collaboration",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "Prism",
+      "slug": "Prism",
       "composer": "bermei.inazawa ft. Chata",
       "pack": "lanota_collaboration",
       "difficulty": {
@@ -64,6 +70,7 @@
     },
     {
       "title": "Protoflicker",
+      "slug": "Protoflicker",
       "composer": "Silentroom",
       "pack": "lanota_collaboration",
       "difficulty": {
@@ -74,6 +81,7 @@
     },
     {
       "title": "Stasis",
+      "slug": "Stasis",
       "composer": "Maozon",
       "pack": "lanota_collaboration",
       "difficulty": {

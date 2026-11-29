@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "cry of viyella",
+      "slug": "cry of viyella",
       "composer": "Laur",
       "pack": "eternal_core",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "I've heard it said",
+      "slug": "I've heard it said",
       "composer": "Combatplayer",
       "pack": "eternal_core",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "memoryfactory.lzh",
+      "slug": "memoryfactory.lzh",
       "composer": "Frums",
       "pack": "eternal_core",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "Relentless",
+      "slug": "Relentless",
       "composer": "Akira Complex",
       "pack": "eternal_core",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "Lumia",
+      "slug": "Lumia",
       "composer": "sky_delta",
       "pack": "eternal_core",
       "difficulty": {
@@ -55,6 +60,7 @@
     },
     {
       "title": "Essence of Twilight",
+      "slug": "Essence of Twilight",
       "composer": "ak+q",
       "pack": "eternal_core",
       "difficulty": {
@@ -65,6 +71,7 @@
     },
     {
       "title": "PRAGMATISM",
+      "slug": "PRAGMATISM",
       "composer": "Laur",
       "pack": "eternal_core",
       "difficulty": {
@@ -76,6 +83,7 @@
     },
     {
       "title": "Sheriruth",
+      "slug": "Sheriruth",
       "composer": "Team Grimoire",
       "pack": "eternal_core",
       "difficulty": {
@@ -86,6 +94,7 @@
     },
     {
       "title": "虚空の夢",
+      "slug": "虚空の夢",
       "composer": "ak+q feat. Sennzai",
       "pack": "eternal_core",
       "difficulty": {

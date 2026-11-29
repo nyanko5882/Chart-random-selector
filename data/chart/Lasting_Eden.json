@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "WAIT FOR DAWN",
+      "slug": "WAIT FOR DAWN",
       "composer": "U-ske feat. 棗いつき",
       "pack": "lasting_eden",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "レイヴンズ・プライド",
+      "slug": "レイヴンズ・プライド",
       "composer": "みーに feat. はらもりよしな",
       "pack": "lasting_eden",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Rise of the World",
+      "slug": "Rise of the World",
       "composer": "cosMo@暴走P",
       "pack": "lasting_eden",
       "difficulty": {
@@ -34,6 +37,7 @@
     },
     {
       "title": "UNKNOWN LEVELS",
+      "slug": "UNKNOWN LEVELS",
       "composer": "Yuta Imai",
       "pack": "lasting_eden",
       "difficulty": {
@@ -44,6 +48,7 @@
     },
     {
       "title": "Abstruse Dilemma",
+      "slug": "Abstruse Dilemma",
       "composer": "Ashrount vs. 打打だいず",
       "pack": "lasting_eden",
       "difficulty": {
@@ -54,6 +59,7 @@
     },
     {
       "title": "Primeval Texture",
+      "slug": "Primeval Texture",
       "composer": "くるぶっこちゃん",
       "pack": "lasting_eden",
       "difficulty": {
@@ -64,6 +70,7 @@
     },
     {
       "title": "Technicolour",
+      "slug": "Technicolour",
       "composer": "Maozon",
       "pack": "lasting_eden",
       "difficulty": {
@@ -74,6 +81,7 @@
     },
     {
       "title": "Logos",
+      "slug": "Logos",
       "composer": "polysha feat. 高城みよ",
       "pack": "lasting_eden",
       "difficulty": {
@@ -84,6 +92,7 @@
     },
     {
       "title": "Ego Eimi",
+      "slug": "Ego Eimi",
       "composer": "BlackY feat. Risa Yuzuki",
       "pack": "lasting_eden",
       "difficulty": {
@@ -94,6 +103,7 @@
     },
     {
       "title": "Arghena",
+      "slug": "Arghena",
       "composer": "Feryquitous vs Laur",
       "pack": "lasting_eden",
       "difficulty": {
@@ -104,6 +114,7 @@
     },
     {
       "title": "Transient Space",
+      "slug": "Transient Space",
       "composer": "sleepless, Gardens, aspect",
       "pack": "lasting_eden",
       "difficulty": {
@@ -114,6 +125,7 @@
     },
     {
       "title": "Nameless Passion",
+      "slug": "Nameless Passion",
       "composer": "天束 feat.Sennzai",
       "pack": "lasting_eden",
       "difficulty": {
@@ -124,6 +136,7 @@
     },
     {
       "title": "TeraVolt",
+      "slug": "TeraVolt",
       "composer": "Katali",
       "pack": "lasting_eden",
       "difficulty": {

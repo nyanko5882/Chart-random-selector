@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "HELLOHELL",
+      "slug": "HELLOHELL",
       "composer": "暁Records",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "〇、",
+      "slug": "〇、",
       "composer": "Kolaa & 熊子",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Awaken In Ruins",
+      "slug": "Awaken In Ruins",
       "composer": "Supa7onyz",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -35,6 +38,7 @@
     },
     {
       "title": "MORNINGLOOM",
+      "slug": "MORNINGLOOM",
       "composer": "saaa",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -46,6 +50,7 @@
     },
     {
       "title": "Lethal Voltage",
+      "slug": "Lethal Voltage",
       "composer": "siqlo",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -56,6 +61,7 @@
     },
     {
       "title": "Leave All Behind",
+      "slug": "Leave All Behind",
       "composer": "rider",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -66,6 +72,7 @@
     },
     {
       "title": "Old School Salvage",
+      "slug": "Old School Salvage",
       "composer": "DJ SHARPNEL",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -76,6 +83,7 @@
     },
     {
       "title": "ディストーション・ニンゲン",
+      "slug": "ディストーション・ニンゲン",
       "composer": "DJ Myosuke & KAJI",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -86,6 +94,7 @@
     },
     {
       "title": "epitaxy",
+      "slug": "epitaxy",
       "composer": "Camellia",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -97,6 +106,7 @@
     },
     {
       "title": "Hailstone",
+      "slug": "Hailstone",
       "composer": "Kazki Misora",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -107,6 +117,7 @@
     },
     {
       "title": "フレテミタイ",
+      "slug": "フレテミタイ",
       "composer": "みきとP",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -118,6 +129,7 @@
     },
     {
       "title": "プレヤ",
+      "slug": "プレヤ",
       "composer": "qfeileadh&レゾナンスもえこ",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -129,6 +141,7 @@
     },
     {
       "title": "astral.exe",
+      "slug": "astral.exe",
       "composer": "Synzak & Laxeno57",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -139,6 +152,7 @@
     },
     {
       "title": "Black Mirror on the Wall",
+      "slug": "Black Mirror on the Wall",
       "composer": "暁Records",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -150,6 +164,7 @@
     },
     {
       "title": "TRPNO",
+      "slug": "TRPNO",
       "composer": "Nauts",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -160,6 +175,7 @@
     },
     {
       "title": "τ (tau)",
+      "slug": "τ (tau)",
       "composer": "Wooden",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -170,6 +186,7 @@
     },
     {
       "title": "Won't Back Down",
+      "slug": "Won't Back Down",
       "composer": "Pure 100% / KASA",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -180,6 +197,7 @@
     },
     {
       "title": "Someday",
+      "slug": "Someday",
       "composer": "NieN",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -190,6 +208,7 @@
     },
     {
       "title": "disintegration",
+      "slug": "disintegration",
       "composer": "ひゅ～ぶ",
       "pack": "extend_archive_3_illusions",
       "difficulty": {
@@ -201,6 +220,7 @@
     },
     {
       "title": "ROST PAGE GENE",
+      "slug": "ROST PAGE GENE",
       "composer": "MYUKKE.",
       "pack": "extend_archive_3_illusions",
       "difficulty": {

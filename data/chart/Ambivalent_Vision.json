@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Blossoms",
+      "slug": "Blossoms",
       "composer": "T2Kazuya",
       "pack": "ambivalent_vision",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "vsキミ戦争",
+      "slug": "vsキミ戦争",
       "composer": "U-ske (feat. lueur)",
       "pack": "ambivalent_vision",
       "difficulty": {
@@ -24,6 +26,7 @@
     },
     {
       "title": "Moonheart",
+      "slug": "Moonheart",
       "composer": "翡乃イスカ",
       "pack": "ambivalent_vision",
       "difficulty": {
@@ -35,6 +38,7 @@
     },
     {
       "title": "Genesis",
+      "slug": "Genesis",
       "composer": "Iris",
       "pack": "ambivalent_vision",
       "difficulty": {
@@ -45,6 +49,7 @@
     },
     {
       "title": "Lethaeus",
+      "slug": "Lethaeus",
       "composer": "Silentroom",
       "pack": "ambivalent_vision",
       "difficulty": {
@@ -55,6 +60,7 @@
     },
     {
       "title": "corps-sans-organes",
+      "slug": "corps-sans-organes",
       "composer": "cybermiso",
       "pack": "ambivalent_vision",
       "difficulty": {

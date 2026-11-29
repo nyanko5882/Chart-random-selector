@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "Alice à la mode",
+      "slug": "Alice a la mode",
       "composer": "Masanori Akita",
       "pack": "ephemeral_page",
       "difficulty": {
@@ -14,6 +15,7 @@
     },
     {
       "title": "Eccentric Tale",
+      "slug": "Eccentric Tale",
       "composer": "Yamajet",
       "pack": "ephemeral_page",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Alice's Suitcase",
+      "slug": "Alice's Suitcase",
       "composer": "Endorfin.",
       "pack": "ephemeral_page",
       "difficulty": {
@@ -35,6 +38,7 @@
     },
     {
       "title": "Jump",
+      "slug": "Jump",
       "composer": "Rasmus Faber",
       "pack": "ephemeral_page",
       "difficulty": {
@@ -45,6 +49,7 @@
     },
     {
       "title": "Felis",
+      "slug": "Felis",
       "composer": "M2U",
       "pack": "ephemeral_page",
       "difficulty": {
@@ -55,6 +60,7 @@
     },
     {
       "title": "Beside You",
+      "slug": "Beside You",
       "composer": "江口孝宏",
       "pack": "ephemeral_page",
       "difficulty": {
@@ -65,6 +71,7 @@
     },
     {
       "title": "Heart Jackin'",
+      "slug": "Heart Jackin'",
       "composer": "Yu_Asahina",
       "pack": "ephemeral_page",
       "difficulty": {
@@ -75,6 +82,7 @@
     },
     {
       "title": "アリス・リデルに捧ぐ",
+      "slug": "アリス・リデルに捧ぐ",
       "composer": "モリモリあつし",
       "pack": "ephemeral_page",
       "difficulty": {

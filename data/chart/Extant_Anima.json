@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "See the Lights!",
+      "slug": "See the Lights!",
       "composer": "polysha feat. しろさきあや",
       "pack": "extant_anima",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "朱月ノ姫",
+      "slug": "朱月ノ姫",
       "composer": "technoplanet feat. 夕月ティア",
       "pack": "extant_anima",
       "difficulty": {
@@ -25,6 +27,7 @@
     },
     {
       "title": "Dual Dependency",
+      "slug": "Dual Dependency",
       "composer": "seatrus",
       "pack": "extant_anima",
       "difficulty": {
@@ -36,6 +39,7 @@
     },
     {
       "title": "Lilly",
+      "slug": "Lilly",
       "composer": "Juggernaut.",
       "pack": "extant_anima",
       "difficulty": {
@@ -47,6 +51,7 @@
     },
     {
       "title": "多次元宇宙融合論",
+      "slug": "多次元宇宙融合論",
       "composer": "TAKIO feat. つぐ",
       "pack": "extant_anima",
       "difficulty": {
@@ -58,6 +63,7 @@
     },
     {
       "title": "Factorder",
+      "slug": "Factorder",
       "composer": "瀬名 feat. 梨雛",
       "pack": "extant_anima",
       "difficulty": {
@@ -69,6 +75,7 @@
     },
     {
       "title": "incomplete the one",
+      "slug": "incomplete the one",
       "composer": "Halv feat.Kuroa*",
       "pack": "extant_anima",
       "difficulty": {
@@ -80,6 +87,7 @@
     },
     {
       "title": "CHAOSBLAST",
+      "slug": "CHAOSBLAST",
       "composer": "QURELESS + 柚子花",
       "pack": "extant_anima",
       "difficulty": {
@@ -91,6 +99,7 @@
     },
     {
       "title": "Welcome, Queen of Fiction.",
+      "slug": "Welcome, Queen of Fiction.",
       "composer": "打打だいず",
       "pack": "extant_anima",
       "difficulty": {
@@ -102,6 +111,7 @@
     },
     {
       "title": "AlterGate",
+      "slug": "AlterGate",
       "composer": "MisoilePunch♪ ~タケノコ添え~",
       "pack": "extant_anima",
       "difficulty": {

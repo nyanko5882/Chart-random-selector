@@ -4,6 +4,7 @@
   "songs": [
     {
       "title": "心の痛み",
+      "slug": "心の痛み",
       "composer": "Toby Fox",
       "pack": "undertale",
       "difficulty": {
@@ -15,6 +16,7 @@
     },
     {
       "title": "華麗なる死闘",
+      "slug": "華麗なる死闘",
       "composer": "Toby Fox",
       "pack": "undertale",
       "difficulty": {
@@ -26,6 +28,7 @@
     },
     {
       "title": "最高の悪夢",
+      "slug": "最高の悪夢",
       "composer": "Toby Fox",
       "pack": "undertale",
       "difficulty": {
@@ -37,6 +40,7 @@
     },
     {
       "title": "これでホントにサヨナラ",
+      "slug": "これでホントにサヨナラ",
       "composer": "Toby Fox",
       "pack": "undertale",
       "difficulty": {
@@ -48,6 +52,7 @@
     },
     {
       "title": "MEGALOVANIA",
+      "slug": "MEGALOVANIA",
       "composer": "Toby Fox",
       "pack": "undertale",
       "difficulty": {
@@ -59,6 +64,7 @@
     },
     {
       "title": "スパイダーダンス",
+      "slug": "スパイダーダンス",
       "composer": "Toby Fox",
       "pack": "undertale",
       "difficulty": {
@@ -70,6 +76,7 @@
     },
     {
       "title": "正義の槍",
+      "slug": "正義の槍",
       "composer": "Toby Fox",
       "pack": "undertale",
       "difficulty": {
@@ -81,6 +88,7 @@
     },
     {
       "title": "アズゴア",
+      "slug": "アズゴア",
       "composer": "Toby Fox",
       "pack": "undertale",
       "difficulty": {
