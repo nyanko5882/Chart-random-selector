@@ -20,6 +20,9 @@ body > div {
 #condition {
     padding: 10px;
     height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
 }
 
 .dialog { /*hidden*/
@@ -36,6 +39,9 @@ body > div {
 
 article {
     margin-left: 24px;
+    margin-bottom: 6px;
+    width: 100%;
+    height: auto;
 }
 #diff-badge {
     position: relative;
@@ -64,4 +70,28 @@ article {
 #main {
     padding: 10px;
     height: 100%;
+    width: 50%;
+}
+h2 {
+    width: 100%;
+    text-align: center;
+}
+button {
+    cursor: pointer;
+}
+#difficultType-list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 4px;
+    width: 80%;
+    height: 100%;
+}
+#condition-packs {
+    height: 120px;
+}
+#draw {
+    align-self: center;
+    margin-top: 32px;
+    transform: scale(1.5);
 }
