@@ -1,3 +1,5 @@
+document.getElementById('remove-setting').toggleAttribute("hidden", true);
+
 import { pttCal } from "./ptt-calculator.js";
 
 const $ = (sel) => document.querySelector(sel);
